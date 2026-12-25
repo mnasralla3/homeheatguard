@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "HomeHeatGuard: physiology-informed IoT-edge early warning of occupant heat strain during heatwave power outages"
+authors:
+  - family-names: Nasralla
+    given-names: Moustafa
+    affiliation: "Prince Sultan University"
+  - family-names: Shatarat
+    given-names: Nasim K.
+    affiliation: "The University of Jordan"
+  - family-names: Barham
+    given-names: Diala
+    affiliation: "Queen's University Belfast"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/mnasralla3/homeheatguard"

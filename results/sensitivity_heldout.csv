@@ -1,0 +1,6 @@
+case,n_danger,n_safe,dual_actionable_pct,dual_fa_pct,dose_actionable_pct,dose_fa_pct,temp31_actionable_pct,temp31_fa_pct,hi_actionable_pct,hi_fa_pct
+Base,882,630,99.0,2.7,94.0,3.7,5.4,21.3,28.6,2.1
+Second random seed,882,630,99.5,2.2,94.0,2.9,5.4,21.3,28.8,2.1
+Forecast bias SD 3 K,882,630,98.6,3.0,93.9,4.0,5.4,21.3,28.8,2.1
+Fluid replacement 0.5/0.25,1003,509,99.3,2.2,96.4,1.4,19.7,2.6,20.6,0.0
+Fluid replacement 0.9/0.75,362,1150,71.8,3.3,80.9,4.3,13.0,56.9,42.8,32.0
