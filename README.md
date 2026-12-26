@@ -44,6 +44,10 @@ With individual variability in fluid replacement (±0.2), sweat rate (lognormal,
 
 ![Comparison](figures/Figure6.png)
 
+### Adaptive comfort (`scripts/05_adaptive_comfort.py`)
+
+Indoor operative temperature during each outage scored against the EN 16798-1 Category II adaptive limit (median hours and degree-hours above the limit over 48 h). Comfort and safety rank the envelope measures alike (Spearman −0.86 in Riyadh, −0.96 in Amman); roof insulation is the best single measure on both. In Riyadh the running mean outdoor temperature exceeds the standard's 30 °C bound, so those values are indicative.
+
 ## Repository layout
 
 ```
@@ -58,6 +62,7 @@ scripts/
   02_lookup.py       JOS-3 constant-exposure lookup and emulator tables (~4 min)
   03_evaluate.py     calibration on 2019–2022, test on 2023–2025, delivery
   04_robustness.py   comparison with alternative warnings, mismatch and variability tests
+  05_adaptive_comfort.py  EN 16798-1 adaptive comfort of the envelope variants (dwelling model only, ~1 min)
 data/
   weather/           hourly Open-Meteo (ERA5-based) data, May–Sep 2019–2025
   heatwave_events.csv
@@ -71,6 +76,8 @@ results/
   variability.csv          individual variability, with and without logged intake (Figure 6c,d)
   window_sensitivity.csv   actionable share for other warning windows
   bootstrap_heatwave.csv   heatwave-clustered bootstrap intervals of the differences
+  adaptive_comfort.csv     hours and degree-hours above the EN 16798-1 limits for every outage
+  adaptive_comfort_summary.csv  medians by city and envelope variant (Table 4)
   emulator_tables.npz    edge-emulator lookup tables
   jos3_lookup.pkl        JOS-3 constant-exposure trajectories
 figures/             figures of the paper
@@ -86,6 +93,7 @@ python scripts/02_lookup.py      # lookup and emulator tables
 python scripts/01_simulate.py    # all outage scenarios
 python scripts/03_evaluate.py    # calibration, held-out test and delivery
 python scripts/04_robustness.py  # comparison with alternative warnings and robustness tests
+python scripts/05_adaptive_comfort.py  # adaptive comfort of the envelope variants
 ```
 
 The random seed of the sensor and forecast errors is fixed (7), but results can differ slightly from the paper with other library versions.
